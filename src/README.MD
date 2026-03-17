@@ -1,6 +1,11 @@
 # Proyecto Backend Node.js – Parte 1
 
-## Descripción
+## Que es Node
+Node.js permite ejecutar JavaScript en el servidor y construir aplicaciones backend.
+ Express.js es un framework que simplifica la creación de servidores web mediante un sistema de rutas, middlewares y manejo de peticiones HTTP.
+ En una aplicación web, el cliente envía una solicitud al servidor, el servidor procesa la lógica de la aplicación y devuelve una respuesta en formato HTML o JSON.
+
+## Descripción del proyecto
 
 Este proyecto corresponde a la primera parte del trabajo integrador del módulo de JavaScript backend.
 La aplicación consiste en un servidor desarrollado con **Node.js** y **Express**, capaz de servir contenido web, manejar rutas básicas y registrar eventos en archivos planos.
@@ -43,7 +48,7 @@ La carpeta **src** contiene todo el código fuente de la aplicación.
 1. Clonar el repositorio:
 
 ```
-git clone <url-del-repositorio>
+git clone <https://github.com/yasclou/proyecto-6-7-8.git>
 ```
 
 2. Instalar dependencias:
@@ -129,9 +134,15 @@ Cada registro incluye:
 
 ## Justificación técnica
 
-Se eligió utilizar **index.js** como archivo principal debido a que es una convención ampliamente utilizada en proyectos Node.js para representar el punto de entrada de la aplicación.
+Se eligió utilizar **index.js** como archivo principal debido a que es ampliamente utilizado en proyectos Node.js para como punto de entrada de la aplicación.
 
 La estructura modular del proyecto (controllers, routes, middlewares, services) permite escalar la aplicación fácilmente en futuras etapas, facilitando la integración con bases de datos, autenticación JWT y una API REST completa.
+
+Se definieron dos scripts principales para ejecutar la aplicación:
+
+- "npm start": ejecuta el servidor utilizando Node.js, pensado para entornos de producción.
+- "npm run dev": utiliza nodemon para reiniciar automáticamente el servidor durante el desarrollo, mejorando la eficiencia al evitar reinicios manuales.
+
 
 ---
 
